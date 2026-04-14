@@ -1,0 +1,26 @@
+[
+  {
+    "id": "asbab_al_nuzul",
+    "title": "Asbab al-Nuzul",
+    "subtitle": "Occasions of Revelation",
+    "description": "Asbab al-Nuzul refers to the historical context in which specific verses of the Quran were revealed. Understanding these occasions helps in comprehending the practical application and wisdom behind the divine message.",
+    "icon": "history_edu_rounded",
+    "content": "### What is Asbab al-Nuzul?\n\nThe term 'Asbab al-Nuzul' (أسباب النزول) literally means 'reasons or occasions of revelation'. It is a branch of Quranic sciences that focuses on the events, questions, or circumstances that preceded the revelation of specific verses or chapters.\n\n### Importance\n\n1. **Contextual Understanding**: Many verses were revealed in response to specific events in the life of the Prophet Muhammad (PBUH) or questions from his companions.\n2. **Legal Application**: It helps scholars understand the scope of a ruling—whether it is general or specific to a certain situation.\n3. **Clarity**: It removes ambiguity from verses that might seem contradictory without historical context.\n\n### Famous Scholars\n\nSeveral classical scholars dedicated entire works to this field, most notably:\n- **Al-Wahidi**: His book *Asbab al-Nuzul* is one of the earliest and most authoritative.\n- **Al-Suyuti**: Author of *Lubab al-Nuqul fi Asbab al-Nuzul*."
+  },
+  {
+    "id": "ijaz_al_quran",
+    "title": "I'jaz al-Quran",
+    "subtitle": "The Miraculous Nature",
+    "description": "Explaining the inimitability of the Quran in its language, structure, and scientific insights.",
+    "icon": "auto_awesome_rounded",
+    "content": "### The Miracle of the Quran\n\n'I'jaz' (إعجاز) refers to the miraculous nature of the Quran that makes it inimitable. No human or jinn could produce a work like it, even a single chapter.\n\n### Aspects of I'jaz\n\n1. **Linguistic Miracle**: The eloquence, word choice, and rhythmic structure of the Quran surpassed the greatest poets of Arabia.\n2. **Scientific Miracle**: References to embryology, geology, and astronomy that were unknown at the time of revelation.\n3. **Historical Accuracy**: Accurate accounts of past nations and prophets that the Prophet (PBUH) had no access to.\n4. **Legislative Miracle**: A comprehensive and balanced law (Shariah) that remains applicable across times and cultures."
+  },
+  {
+    "id": "tafseer_methodology",
+    "title": "Tafseer Methodology",
+    "subtitle": "The Art of Interpretation",
+    "description": "An overview of how scholars interpret the Quranic text and the schools of thought involved.",
+    "icon": "menu_book_rounded",
+    "content": "### What is Tafseer?\n\n'Tafseer' (تفسير) is the science of explaining and interpreting the Quran. Its goal is to uncover the meanings of the verses and the wisdom behind them.\n\n### Sources of Tafseer\n\n1. **Quran by Quran**: Explaining one verse by referring to another.\n2. **Quran by Sunnah**: Using the Prophet's (PBUH) explanations and actions.\n3. **Sayings of Companions**: The Sahabah (RA) witnessed the revelation and understood it best.\n4. **Arabic Language**: Using classical Arabic grammar and lexicography.\n\n### Types of Tafseer\n\n- **Tafseer bi-al-Ma'thur**: Interpretation based on transmitted reports (Quran, Hadith).\n- **Tafseer bi-al-Ra'y**: Interpretation based on sound reasoning and independent judgment (within scholarly limits)."
+  }
+]

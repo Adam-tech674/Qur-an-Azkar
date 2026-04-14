@@ -1,0 +1,6 @@
+{
+  "surahs": [
+    { "number": 1, "nameAr": "الفاتحة", "nameEn": "Al-Fatiha", "ayahCount": 7 }
+  ],
+  "_note": "This is a placeholder. Real data comes from SurahData.dart static list."
+}

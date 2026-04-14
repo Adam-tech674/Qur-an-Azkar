@@ -1,0 +1,42 @@
+[
+  {
+    "id": "morning_1",
+    "category": "Morning",
+    "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "translation": "We have reached the morning and at this very time unto Allah belongs all sovereignty, and all praise is for Allah. None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.",
+    "transliteration": "Asbahna wa-asbahal-mulku lillahi walhamdu lillahi, la ilaha illallahu wahdahu la sharika lahu, lahul-mulku walahul-hamdu wahuwa 'ala kulli shay'in qadir.",
+    "count": 1,
+    "reference": "Muslim 4/2088",
+    "audioUrl": null
+  },
+  {
+    "id": "morning_2",
+    "category": "Morning",
+    "arabic": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+    "translation": "O Allah, by Your leave we have reached the morning and by Your leave we have reached the evening, by Your leave we live and die and unto You is our resurrection.",
+    "transliteration": "Allahumma bika asbahna, wabika amsayna, wabika nahya, wabika namutu wa-ilaykan-nushur.",
+    "count": 1,
+    "reference": "Tirmidhi 3/142",
+    "audioUrl": null
+  },
+  {
+    "id": "evening_1",
+    "category": "Evening",
+    "arabic": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "translation": "We have reached the evening and at this very time unto Allah belongs all sovereignty, and all praise is for Allah. None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.",
+    "transliteration": "Amsayna wa-amsayal-mulku lillahi walhamdu lillahi, la ilaha illallahu wahdahu la sharika lahu, lahul-mulku walahul-hamdu wahuwa 'ala kulli shay'in qadir.",
+    "count": 1,
+    "reference": "Muslim 4/2088",
+    "audioUrl": null
+  },
+  {
+    "id": "after_prayer_1",
+    "category": "After Prayer",
+    "arabic": "أَسْتَغْفِرُ اللهَ (ثَلَاثَاً) اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+    "translation": "I ask Allah for forgiveness (three times). O Allah, You are Peace and from You comes peace. Blessed are You, O Owner of majesty and honor.",
+    "transliteration": "Astaghfirullah (3 times). Allahumma Antas-Salam wa minkas-salam, tabarakta ya dhal-jalali wal-ikram.",
+    "count": 1,
+    "reference": "Muslim 1/414",
+    "audioUrl": null
+  }
+]
